@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>En memoria de Gloria Esther Campodonico Anton</title>
+<meta property="og:title" content="En memoria de Gloria Esther Campodonico Anton">
+<meta property="og:description" content="Invitación a la misa · Sábado 2 de enero de 2027">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--tinta:#454745;--rosa:#6b5020;--oro:#a98a52;--salvia:#735a2c;--crema:#fbf8f4}
+body{background:#efe8e3;color:var(--tinta);font-family:'Cormorant Garamond',Georgia,serif;font-size:19px;line-height:1.45;text-align:center}
+#tel,#scroll{display:contents}
+:root{--w:min(100vw,480px)}
+.hoja{position:relative;width:var(--w);margin:0 auto;background:var(--crema);min-height:100vh;overflow:hidden}
+/* El fondo se parte en dos: arriba (cruz y flores) y abajo (flores), sin recortarse ni estirarse */
+.hoja::before,.hoja::after{content:"";position:absolute;left:0;width:100%;height:calc(var(--w)*.708);background:url(fondo.png) no-repeat;background-size:100% auto;pointer-events:none}
+.hoja::before{top:0;background-position:top;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+.hoja::after{bottom:0;background-position:bottom;-webkit-mask-image:linear-gradient(transparent,#000 30%);mask-image:linear-gradient(transparent,#000 30%)}
+main{position:relative;z-index:1;padding:calc(var(--w)*.23) 34px calc(var(--w)*.46)}
+.sup{letter-spacing:.24em;text-transform:uppercase;font-size:14px;color:var(--salvia);font-weight:600}
+.foto{width:210px;height:260px;margin:22px auto;border-radius:105px 105px 14px 14px;padding:6px;border:1px solid var(--oro);background:#fff8}
+.foto div{width:100%;height:100%;border-radius:99px 99px 10px 10px;background:#eeeae0;overflow:hidden;display:flex;align-items:center;justify-content:center;color:var(--rosa);font-style:italic}
+.foto img{width:100%;height:100%;object-fit:cover;object-position:center top}
+h1{font-family:'Great Vibes',cursive;font-weight:400;font-size:42px;line-height:1.15;color:var(--rosa)}
+.fechas{margin:12px -14px 0;font-size:15px;white-space:nowrap;display:flex;justify-content:center;gap:8px;align-items:center}
+.sep{width:90px;height:1px;background:var(--oro);margin:30px auto;opacity:.6}
+.frase{font-style:italic;font-size:21px}
+.frase+.frase{margin-top:14px}
+.fecha-misa{display:flex;align-items:center;justify-content:center;gap:16px;margin:16px 0}
+.fecha-misa span{border-top:1px solid var(--oro);border-bottom:1px solid var(--oro);padding:6px 0;width:92px;text-transform:uppercase;font-size:15px;letter-spacing:.1em}
+.fecha-misa b{font-size:58px;font-weight:500;color:var(--rosa);line-height:1}
+.iglesia{font-size:24px;font-weight:600}
+.btn{display:inline-block;margin-top:16px;padding:12px 28px;border-radius:40px;border:1px solid var(--rosa);color:var(--rosa);background:#fffc;text-decoration:none;font:600 17px 'Cormorant Garamond',Georgia,serif;cursor:pointer}
+.btn.lleno{background:var(--rosa);color:#fff}
+.familia{font-family:'Great Vibes',cursive;font-size:32px;color:var(--rosa)}
+#portada{position:fixed;inset:0;z-index:5;background:var(--crema) url(fondo.png) center/100% 100% no-repeat;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:30px;transition:opacity .8s,visibility .8s}
+#portada.fuera{opacity:0;visibility:hidden}
+#musica{position:fixed;right:14px;bottom:14px;z-index:4;width:46px;height:46px;border-radius:50%;border:1px solid var(--oro);background:#fffd;color:var(--rosa);font-size:20px;cursor:pointer}
+#musica.pausa{opacity:.55;text-decoration:line-through}
+/* En computadora: columna de 480px al centro, fondo crema a los lados */
+html{background:#f1e9dc}
+body{background:#f1e9dc}
+.hoja{box-shadow:0 0 40px rgba(90,70,40,.18)}
+#portada{left:50%;right:auto;width:var(--w);transform:translateX(-50%)}
+#musica{right:calc((100% - var(--w))/2 + 14px)}
+#abrir{background:transparent;color:var(--rosa);border:1.5px solid var(--rosa)}
+/* Toques dorados */
+.hoja main::before{content:"";position:absolute;inset:12px;border:1px solid rgba(184,146,74,.45);border-radius:6px;pointer-events:none}
+.sep{position:relative;width:150px;background:linear-gradient(90deg,transparent,#b8924a,transparent);opacity:1}
+.sep::after{content:"✦";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:0 8px;background:var(--crema);color:#b8924a;font-size:13px;line-height:1}
+.foto{padding:5px;border:0;background:linear-gradient(145deg,#a57c33,#e8d39a 35%,#b08a42 65%,#e3cb8e);box-shadow:0 8px 22px rgba(120,90,35,.22)}
+.foto div{border:3px solid var(--crema)}
+h1,.familia{background:linear-gradient(100deg,#6b5020 20%,#a98438 50%,#6b5020 80%);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 4px}
+.fecha-misa b{color:#a07c34}
+.fecha-misa span{border-color:#b8924a}
+.btn.lleno{background:linear-gradient(135deg,#6b5020,#9a7830 50%,#6b5020);border-color:#b8924a;box-shadow:0 4px 14px rgba(120,90,35,.3)}
+#portada{overflow:hidden}
+/* Letras más grandes */
+body{font-size:23px}
+.sup{font-size:17px;letter-spacing:.2em}
+h1{font-size:49px}
+.fechas{font-size:17.5px;font-weight:600;margin-left:-22px;margin-right:-22px;gap:6px}
+.frase{font-size:25px}
+.fecha-misa span{font-size:18px;width:100px}
+.fecha-misa b{font-size:70px}
+.iglesia{font-size:29px}
+.btn{font-size:21px}
+.familia{font-size:40px}
+#hora{font-size:25px}
+@media (max-width:359px){.fechas{flex-direction:column;gap:0}}
+.btn{white-space:nowrap;padding-left:22px;padding-right:22px}
+/* Espacio para los trazos altos de la letra cursiva (evita que se corten) */
+h1,.familia{line-height:1.3;padding:.28em 8px .12em}
+h1{margin-top:-.1em}
+/* Fechas de nacimiento y fallecimiento */
+.fechas{font-family:'Montserrat',Arial,sans-serif;font-size:clamp(12px,3.6vw,15px);font-weight:500;letter-spacing:.02em;font-variant-numeric:lining-nums}
+/* Botón de música pequeño */
+#musica{width:20px;height:20px;font-size:10px;line-height:1;padding:0;border:1px solid var(--oro)}
+#musica::before{content:"";position:absolute;inset:-12px}
+#musica{background:transparent}
+</style>
+</head>
+<body>
+<div id="tel">
+<div id="portada">
+  <p class="sup">En memoria de</p>
+  <h1>Gloria Esther<br>Campodonico Anton</h1>
+  <button class="btn lleno" id="abrir">Abrir invitación</button>
+</div>
+
+<div id="scroll">
+<div class="hoja">
+<main>
+  <p class="sup">En memoria de</p>
+  <div class="foto"><div><img src="foto.png" alt="Gloria Esther Campodonico Anton" onerror="this.parentNode.textContent='Su fotografía'"></div></div>
+  <h1>Gloria Esther<br>Campodonico Anton</h1>
+  <p class="fechas"><span>16 de febrero, 1939</span>–<span>02 de diciembre, 2026</span></p>
+  <div class="sep"></div>
+
+  <p class="frase">Tu partida dejó un vacío inmenso en nuestras vidas, pero tu amor, tus enseñanzas y cada recuerdo vivirán eternamente en nosotros.</p>
+  <p class="frase">Aunque ya no podamos verte, siempre te llevaremos en nuestros corazones.</p>
+  <div class="sep"></div>
+
+  <p class="familia">Su esposo e hija</p>
+  <p>le invitamos a acompañarnos en la santa misa en su memoria</p>
+  <div class="fecha-misa"><span>Sábado</span><b>2</b><span>Enero</span></div>
+  <p class="sup">2027</p>
+  <p id="hora" style="margin-top:8px"></p>
+  <div class="sep"></div>
+
+  <p class="sup">Lugar</p>
+  <p class="iglesia">Iglesia Stella Maris</p>
+  <p>Av. Monseñor Domingo Comín<br>Guayaquil, Ecuador</p>
+  <a class="btn" href="https://maps.app.goo.gl/Tyg2JPQLUtGmRi9P7" target="_blank" rel="noopener">Ver ubicación</a>
+  <div class="sep"></div>
+
+  <p>Agradecemos confirmar su asistencia</p>
+  <a class="btn lleno" id="confirmar" target="_blank" rel="noopener">Confirmar Asistencia</a>
+</main>
+</div>
+</div>
+
+<button id="musica" class="pausa" aria-label="Pausar o reproducir música">♪</button>
+</div>
+<audio id="audio" src="musica.mp3" loop preload="auto"></audio>
+
+<script>
+/* ===== DATOS EDITABLES ===== */
+var HORA = "";                    // ejemplo: "10h00"
+var WHATSAPP = "593982214890";    // número que recibe las confirmaciones
+/* =========================== */
+document.getElementById('hora').textContent = HORA ? 'Hora: ' + HORA : 'Hora por confirmar';
+document.getElementById('confirmar').href = 'https://wa.me/' + WHATSAPP + '?text=' +
+  encodeURIComponent('Confirmo mi asistencia a la misa en memoria de Gloria Esther Campodonico Anton, el sábado 2 de enero de 2027.\nNombre: ');
+var audio = document.getElementById('audio'), btn = document.getElementById('musica');
+audio.volume = 0.6;
+audio.onplay = function(){ btn.classList.remove('pausa'); };
+audio.onpause = function(){ btn.classList.add('pausa'); };
+/* Respaldo: si musica.mp3 no está o no carga, el navegador toca una melodía suave */
+var ctx=null, reloj=null, paso_=0, respaldo=false;
+var ACORDES=[[48,60,64,67],[43,59,62,67],[45,60,64,69],[40,59,64,67],[41,60,65,69],[48,60,64,67],[38,62,65,69],[43,59,62,67]];
+function nota(m,vol){
+  var o=ctx.createOscillator(), g=ctx.createGain(), t=ctx.currentTime;
+  o.frequency.value=440*Math.pow(2,(m-69)/12);
+  g.gain.setValueAtTime(0,t); g.gain.linearRampToValueAtTime(vol,t+.03); g.gain.exponentialRampToValueAtTime(.001,t+2.6);
+  o.connect(g); g.connect(ctx.destination); o.start(t); o.stop(t+2.7);
+}
+function tocar(){
+  var a=ACORDES[Math.floor(paso_/8)%8], i=paso_%8;
+  if(i===0) nota(a[0],.14);
+  nota(a[[1,2,3,2][i%4]]-12,.09); paso_++;
+}
+function usarRespaldo(){
+  var C=window.AudioContext||window.webkitAudioContext; if(!C) return;
+  respaldo=true; if(!ctx) ctx=new C(); ctx.resume();
+  if(!reloj){ tocar(); reloj=setInterval(tocar,500); }
+  btn.classList.remove('pausa');
+}
+function callar(){
+  if(reloj){ clearInterval(reloj); reloj=null; if(ctx) ctx.suspend(); btn.classList.add('pausa'); }
+  audio.pause();
+}
+function sonar(){
+  if(respaldo || audio.error){ usarRespaldo(); return; }
+  var p=audio.play();
+  if(p) p.catch(function(e){ if(e.name==='NotSupportedError') usarRespaldo(); });
+}
+audio.addEventListener('error',function(){ if(document.getElementById('portada').className==='fuera') usarRespaldo(); });
+document.getElementById('abrir').onclick = function(){ sonar(); document.getElementById('portada').className = 'fuera'; };
+btn.onclick = function(){ if (reloj || !audio.paused) callar(); else sonar(); };
+document.addEventListener('visibilitychange', function(){ if (document.hidden) callar(); });
+</script>
+</body>
+</html>
