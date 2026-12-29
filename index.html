@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -6,12 +7,13 @@
 <meta name="robots" content="noindex">
 <title>En memoria de Gloria Esther Campodónico Antón</title>
 <meta property="og:title" content="En memoria de Gloria Esther Campodónico Antón">
-<meta property="og:description" content="Invitación a la misa · Sábado 2 de enero de 2027">
+<meta property="og:description" content="Invitación a la misa · Domingo 3 de enero de 2027">
 <!-- Cambia TU-PAGINA.com por la dirección real de tu invitación -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://TU-PAGINA.com/">
 <meta property="og:image" content="https://TU-PAGINA.com/foto2.png">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{--tinta:#454745;--rosa:#6b5020;--oro:#a98a52;--salvia:#735a2c;--crema:#fbf8f4}
@@ -89,6 +91,7 @@ h1{margin-top:-.1em}
 #anio{font-size:25px;font-variant-numeric:lining-nums}
 </style>
 </head>
+
 <body>
 <div id="tel">
 <div id="portada">
@@ -112,7 +115,7 @@ h1{margin-top:-.1em}
 
   <p class="familia">Su esposo e hija</p>
   <p>le invitamos a acompañarnos en la santa misa en su memoria</p>
-  <div class="fecha-misa"><span>Sábado</span><b>2</b><span>Enero</span></div>
+  <div class="fecha-misa"><span>Domingo</span><b>3</b><span>Enero</span></div>
   <p class="sup" id="anio">2027</p>
   <p id="hora" style="margin-top:8px"></p>
   <div class="sep"></div>
@@ -140,14 +143,17 @@ var WHATSAPP = "593982214890";    // número que recibe las confirmaciones
 /* =========================== */
 document.getElementById('hora').innerHTML = HORA ? 'Hora: ' + HORA.replace(/[ap]\.?\s?m\.?/i, '<small>$&</small>') : 'Hora por confirmar';
 document.getElementById('confirmar').href = 'https://wa.me/' + WHATSAPP + '?text=' +
-  encodeURIComponent('Confirmo mi asistencia a la misa en memoria de Gloria Esther Campodónico Antón, el sábado 2 de enero de 2027.\nNombre: ');
+  encodeURIComponent('Confirmo mi asistencia a la misa en memoria de Gloria Esther Campodónico Antón, el domingo 3 de enero de 2027.\nNombre: ');
+
 var audio = document.getElementById('audio'), btn = document.getElementById('musica');
 audio.volume = 0.6;
 audio.onplay = function(){ btn.classList.remove('pausa'); };
 audio.onpause = function(){ btn.classList.add('pausa'); };
+
 /* Respaldo: si musica.mp3 no está o no carga, el navegador toca una melodía suave */
 var ctx=null, reloj=null, paso_=0, respaldo=false;
 var ACORDES=[[48,60,64,67],[43,59,62,67],[45,60,64,69],[40,59,64,67],[41,60,65,69],[48,60,64,67],[38,62,65,69],[43,59,62,67]];
+
 function nota(m,vol){
   var o=ctx.createOscillator(), g=ctx.createGain(), t=ctx.currentTime;
   o.frequency.value=440*Math.pow(2,(m-69)/12);
